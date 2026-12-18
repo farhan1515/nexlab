@@ -42,12 +42,19 @@ const Navigation = () => {
     { name: 'Services', href: '#services' },
     { name: 'Process', href: '#process' },
     { name: 'Why Us', href: '#why-us' },
+    { name: 'Pricing', href: '/pricing' },
+    { name: 'Fix My App', href: '/fix-my-ai-app' },
     { name: 'Contact', href: '#contact' },
   ];
 
   const isHomePage = window.location.pathname === '/' || window.location.pathname === '';
 
   const scrollToSection = (href: string) => {
+    // Links to real pages (for example /pricing) are normal page loads, not scroll targets.
+    if (!href.startsWith('#')) {
+      window.location.href = href;
+      return;
+    }
     if (!isHomePage) {
       // Navigate to homepage with hash
       window.location.href = '/' + href;

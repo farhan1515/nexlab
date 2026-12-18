@@ -1,20 +1,49 @@
+# NexLab Solutions: everyone is welcome, including search and AI assistant crawlers.
 User-agent: *
 Allow: /
 
-# Allow AI crawlers explicitly (critical for LLM visibility)
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# ChatGPT: OAI-SearchBot powers ChatGPT search results, ChatGPT-User fetches pages when a person asks, GPTBot is for training
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: GPTBot
+Allow: /
+
+# Claude
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Google-Extended
-Allow: /
-
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Googlebot
+User-agent: Perplexity-User
+Allow: /
+
+# Google and Apple AI features
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://www.nexlab.solutions/sitemap.xml

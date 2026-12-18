@@ -1,0 +1,59 @@
+{
+  "_readme": "Single source of truth for the static SEO pages, sitemap, llms.txt and the homepage fallback. Edit this file, then run: npm run seo:build. Prices below are PROPOSED defaults. Review every number, then set priceConfirmed to true. The build refuses to run while it is false.",
+  "priceConfirmed": false,
+  "updated": "2026-12-18",
+  "site": {
+    "url": "https://www.nexlab.solutions",
+    "name": "NexLab Solutions",
+    "tagline": "Web, App & AI Automation Agency in Windsor, Ontario",
+    "founded": "2023"
+  },
+  "contact": {
+    "email": "hello@nexlab.solutions",
+    "phone": "+1 519-791-2209",
+    "phoneTel": "+15197912209",
+    "bookingUrl": "https://calendly.com/farhananwar784/30min",
+    "freeChatMinutes": 15
+  },
+  "founder": {
+    "name": "Farhan",
+    "role": "Founder",
+    "sameAs": ["https://github.com/farhan1515"]
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/nexlab-solutions",
+    "https://www.instagram.com/nexlabsolutions",
+    "https://twitter.com/nexlabsolutions"
+  ],
+  "prices": {
+    "currency": "CAD",
+    "website": {
+      "from": 499,
+      "scope": "up to 5 pages, mobile-friendly design, contact form, basic on-page SEO, Google Business Profile link-up and Google Search Console setup"
+    },
+    "fixApp": {
+      "from": 150,
+      "scope": "one clearly described fix, for example a broken login or a failing upload"
+    },
+    "whatsapp": {
+      "from": 350,
+      "scope": "automatic replies to common questions, simple booking or enquiry capture and follow-up messages on one channel"
+    },
+    "receptionist": {
+      "from": 750,
+      "scope": "an AI phone agent that answers calls, answers common questions, books appointments and sends you the lead details"
+    },
+    "automation": {
+      "from": 500,
+      "scope": "one custom workflow, for example invoice reminders, appointment reminders or lead follow-up"
+    },
+    "seo": {
+      "from": 300,
+      "scope": "Google Business Profile setup or clean-up, listings on Bing, Yelp and Apple, and a check of what Google and AI tools currently say about your business"
+    },
+    "mobileApp": {
+      "from": 2500,
+      "scope": "a first working version of a simple iOS and Android app, built once with Flutter or React Native"
+    }
+  }
+}

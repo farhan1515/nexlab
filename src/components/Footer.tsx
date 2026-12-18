@@ -87,18 +87,24 @@ const Footer = () => {
 
   const footerLinks = {
     services: [
-      { name: 'Website Design', href: '#services' },
-      { name: 'WhatsApp & Text Automation', href: '#services' },
-      { name: 'AI Receptionist', href: '#services' },
-      { name: 'Google & AI Search SEO', href: '#services' },
-      { name: 'Custom AI Solutions', href: '#services' },
+      { name: 'Website Design', href: '/website-design-windsor' },
+      { name: 'Mobile Apps', href: '/app-development-windsor' },
+      { name: 'WhatsApp & Text Automation', href: '/ai-receptionist-whatsapp-automation' },
+      { name: 'AI Receptionist', href: '/ai-receptionist-whatsapp-automation' },
+      { name: 'Google & AI Search SEO', href: '/google-and-ai-search-seo' },
+      { name: 'Custom AI Solutions', href: '/ai-automation-for-small-business' },
+      { name: 'Fix My AI-Built App', href: '/fix-my-ai-app' },
     ],
     company: [
       { name: 'Our Process', href: '#process' },
       { name: 'Why Us', href: '#why-us' },
+      { name: 'Pricing', href: '/pricing' },
+      { name: 'About', href: '/about' },
     ],
     support: [
       { name: 'Contact', href: '#contact' },
+      { name: 'FAQ', href: '/faq' },
+      { name: 'Free Business Score', href: '/score' },
     ],
   };
 
@@ -166,8 +172,10 @@ const Footer = () => {
                   <a
                     href={link.href}
                     onClick={(e) => {
-                      e.preventDefault();
-                      document.querySelector(link.href)?.scrollIntoView({ behavior: 'smooth' });
+                      if (link.href.startsWith('#')) {
+                        e.preventDefault();
+                        document.querySelector(link.href)?.scrollIntoView({ behavior: 'smooth' });
+                      }
                     }}
                     className="text-gray-400 hover:text-primary hover:translate-x-1 transition-all duration-300 inline-block"
                   >
@@ -187,8 +195,10 @@ const Footer = () => {
                   <a
                     href={link.href}
                     onClick={(e) => {
-                      e.preventDefault();
-                      document.querySelector(link.href)?.scrollIntoView({ behavior: 'smooth' });
+                      if (link.href.startsWith('#')) {
+                        e.preventDefault();
+                        document.querySelector(link.href)?.scrollIntoView({ behavior: 'smooth' });
+                      }
                     }}
                     className="text-gray-400 hover:text-primary hover:translate-x-1 transition-all duration-300 inline-block"
                   >
