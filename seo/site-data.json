@@ -1,6 +1,6 @@
 {
   "_readme": "Single source of truth for the static SEO pages, sitemap, llms.txt and the homepage fallback. Edit this file, then run: npm run seo:build. Prices below are PROPOSED defaults. Review every number, then set priceConfirmed to true. The build refuses to run while it is false.",
-  "priceConfirmed": false,
+  "priceConfirmed": true,
   "updated": "2026-12-18",
   "site": {
     "url": "https://www.nexlab.solutions",
@@ -20,11 +20,7 @@
     "role": "Founder",
     "sameAs": ["https://github.com/farhan1515"]
   },
-  "sameAs": [
-    "https://www.linkedin.com/company/nexlab-solutions",
-    "https://www.instagram.com/nexlabsolutions",
-    "https://twitter.com/nexlabsolutions"
-  ],
+  "sameAs": [],
   "prices": {
     "currency": "CAD",
     "website": {
