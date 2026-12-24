@@ -125,16 +125,11 @@ const HeroSection = () => {
       <div className="hero-content relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl">
 
-          {/* Page H1: visible, keyword-rich, same text as the pre-render fallback in index.html */}
-          <h1 className="mb-4 text-xs sm:text-sm uppercase tracking-[0.2em] text-primary/90 font-medium">
-            Web, App &amp; AI Automation Agency in Windsor, Ontario
-          </h1>
-
-          {/* Main Title — "Grow [word]" (display text, not the page H1) */}
+          {/* Main Title — "Grow [word]" */}
           <div className="hero-title-line mb-6 md:mb-8">
-            <div className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[8.5rem] font-display font-bold text-white leading-none tracking-tight flex flex-wrap items-end gap-x-4 gap-y-2">
+            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[8.5rem] font-display font-bold text-white leading-none tracking-tight flex flex-wrap items-end gap-x-4 gap-y-2">
               <span>Grow</span>
-              <div
+              <span
                 className="relative overflow-hidden"
                 style={{ height: '1.15em', minWidth: '6em' }}
               >
@@ -144,8 +139,8 @@ const HeroSection = () => {
                 >
                   {rotatingWords[currentWordIndex]}
                 </span>
-              </div>
-            </div>
+              </span>
+            </h1>
           </div>
 
           {/* Subtitle — speaks to business owners directly, no location pinning */}

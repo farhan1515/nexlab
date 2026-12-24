@@ -1,11 +1,11 @@
 {
   "_readme": "Single source of truth for the static SEO pages, sitemap, llms.txt and the homepage fallback. Edit this file, then run: npm run seo:build. Prices below are PROPOSED defaults. Review every number, then set priceConfirmed to true. The build refuses to run while it is false.",
   "priceConfirmed": true,
-  "updated": "2026-12-18",
+  "updated": "2026-12-24",
   "site": {
     "url": "https://www.nexlab.solutions",
     "name": "NexLab Solutions",
-    "tagline": "Web, App & AI Automation Agency in Windsor, Ontario",
+    "tagline": "Web, App & AI Automation Agency for Small Businesses Across Canada",
     "founded": "2023"
   },
   "contact": {

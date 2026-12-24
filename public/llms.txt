@@ -3,20 +3,25 @@
 > NexLab Solutions is a web, app and AI automation agency in Windsor, Ontario, Canada. We build websites and mobile apps, set up AI receptionists and WhatsApp automation, fix apps built with AI tools, and help local businesses get found on Google and AI search. The first 15-minute chat is free, quotes are fixed, and clients own their website, accounts and data.
 
 ## Key facts
-- Location: Windsor, Ontario, Canada. Serves Windsor-Essex in person and clients across Ontario, Canada and the United States remotely.
+- Location: Windsor, Ontario, Canada. Serves Windsor-Essex in person and clients in Toronto, across Ontario, Canada and the United States remotely.
 - Contact: hello@nexlab.solutions, +1 519-791-2209
 - Free first chat: 15 minutes, no sales pitch. Book at https://calendly.com/farhananwar784/30min
 - Starting prices (CAD): website from $499 CAD, message automation from $350 CAD, AI receptionist from $750 CAD, mobile app from $2,500 CAD
 
+- Good fit for: non-technical owners who want a website, app or AI automation on a small budget, and people stuck with an app they built using an AI tool
+
 ## Pages
 - [Pricing](https://www.nexlab.solutions/pricing): Starting prices for websites, AI receptionists, message automation, app fixes and mobile apps from NexLab Solutions in Windsor, Ontario. Free 15-minute chat. Fixed quotes.
-- [Fix My AI-Built App](https://www.nexlab.solutions/fix-my-ai-app): Built an app with Lovable, Bolt, Replit, Base44 or Cursor and it is stuck? NexLab Solutions in Windsor, Ontario reviews it free, explains the problems in plain English and fixes or finishes it.
-- [AI Automation](https://www.nexlab.solutions/ai-automation-for-small-business): What small businesses should automate first with AI, and what it costs. NexLab Solutions in Windsor, Ontario sets up customer replies, bookings and follow-ups. Free 15-minute chat.
+- [Fix My AI-Built App](https://www.nexlab.solutions/fix-my-ai-app): Built an app with Lovable, Bolt, Replit, Base44 or Cursor and it is stuck? NexLab Solutions reviews it free, then fixes or finishes it. From $150 CAD, anywhere in Canada.
+- [AI Automation](https://www.nexlab.solutions/ai-automation-for-small-business): What small businesses should automate first with AI, and what it costs. NexLab Solutions sets up customer replies, bookings and follow-ups across Canada. Free 15-minute chat.
 - [Website Design](https://www.nexlab.solutions/website-design-windsor): Affordable website design in Windsor, Ontario. Websites from $499 CAD, ready in about two weeks, mobile-friendly and built to be found on Google and AI search. Free 15-minute chat.
 - [Mobile Apps](https://www.nexlab.solutions/app-development-windsor): iOS and Android app development in Windsor, Ontario. Apps from $2,500 CAD, built once with Flutter or React Native. Free 15-minute chat to scope your idea.
 - [AI Receptionist](https://www.nexlab.solutions/ai-receptionist-whatsapp-automation): AI receptionist from $750 CAD and WhatsApp auto-replies from $350 CAD for small businesses in Windsor, Ontario and across Canada. Free 15-minute chat.
 - [Google & AI Search](https://www.nexlab.solutions/google-and-ai-search-seo): Get found on Google Maps, ChatGPT and Gemini. NexLab Solutions in Windsor, Ontario sets up your Google Business Profile, listings and website for search and AI answers. From $300 CAD.
 - [About](https://www.nexlab.solutions/about): NexLab Solutions is a small Windsor, Ontario agency that builds websites, apps and AI automation for non-technical business owners. Free 15-minute chat. You own everything.
+- [Build My App Idea](https://www.nexlab.solutions/build-my-app-idea): How to turn an app idea into a real app when you cannot code: what to do first, what it costs in Canada and who can build it. Apps from $2,500 CAD. Free 15-minute chat.
+- [Get More Customers](https://www.nexlab.solutions/get-more-customers): Practical ways for a small business to get more customers and leads, in the order to try them, including what you can do free today. From NexLab Solutions. Free 15-minute chat.
+- [Toronto](https://www.nexlab.solutions/toronto): Websites from $499 CAD, AI automation from $500 CAD and apps from $2,500 CAD for Toronto and GTA small businesses. Fixed quotes. Free 15-minute chat.
 - [FAQ](https://www.nexlab.solutions/faq): Answers about NexLab Solutions pricing, free consultations, website design, app fixes, AI receptionists and AI search in Windsor, Ontario.
 
 ## Optional

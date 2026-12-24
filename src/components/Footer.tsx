@@ -94,16 +94,19 @@ const Footer = () => {
       { name: 'Google & AI Search SEO', href: '/google-and-ai-search-seo' },
       { name: 'Custom AI Solutions', href: '/ai-automation-for-small-business' },
       { name: 'Fix My AI-Built App', href: '/fix-my-ai-app' },
+      { name: 'Build My App Idea', href: '/build-my-app-idea' },
     ],
     company: [
       { name: 'Our Process', href: '#process' },
       { name: 'Why Us', href: '#why-us' },
       { name: 'Pricing', href: '/pricing' },
       { name: 'About', href: '/about' },
+      { name: 'Toronto', href: '/toronto' },
     ],
     support: [
       { name: 'Contact', href: '#contact' },
       { name: 'FAQ', href: '/faq' },
+      { name: 'How to Get More Customers', href: '/get-more-customers' },
       { name: 'Free Business Score', href: '/score' },
     ],
   };

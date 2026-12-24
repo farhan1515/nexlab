@@ -8,28 +8,36 @@ gsap.registerPlugin(ScrollTrigger);
 
 const faqs = [
     {
+        q: "How much does it cost to work with NexLab?",
+        a: "Websites start at $499 CAD, WhatsApp and message automation at $350 CAD, an AI receptionist at $750 CAD, custom AI automation at $500 CAD per workflow and mobile apps at $2,500 CAD. The first 15-minute chat is free, and you get a fixed written quote before any paid work begins."
+    },
+    {
+        q: "Do you work with businesses outside Windsor?",
+        a: "Yes. We are based in Windsor, Ontario and work remotely with businesses in Toronto, across Ontario, the rest of Canada and the United States."
+    },
+    {
+        q: "I am not technical. Can you still help me?",
+        a: "Yes. You do not need a technical plan. Tell us what is not working in your own words, and we explain the options and costs in plain English."
+    },
+    {
+        q: "I built an app with an AI tool and got stuck. Can you fix it?",
+        a: "Usually yes. We review apps built with tools like Lovable, Bolt, Replit, Base44 and Cursor for free, tell you honestly whether to fix or rebuild, and quote a fixed price. Single clear fixes start at $150 CAD."
+    },
+    {
         q: "How can AI actually get me more leads and revenue?",
-        a: "AI doesn't sleep. While you're closed or busy, our AI systems instantly reply to inquiries across WhatsApp, SMS, or website chat. By engaging leads within seconds instead of hours, answering their questions, and booking them directly into your calendar, we capture revenue that would have otherwise gone to your competitors."
+        a: "AI does not create demand by itself. It replies to every enquiry within seconds on WhatsApp, text or website chat, answers common questions and books people into your calendar while you are busy, so fewer enquiries go cold."
     },
     {
         q: "Will an AI receptionist sound like a robotic machine?",
-        a: "No. Our AI voice agents use cutting-edge natural language processing. They sound incredibly human, handle interruptions gracefully, understand accents, and can answer complex questions about your business, pricing, and services. Your customers won't even realize they're talking to AI."
+        a: "Modern voice agents sound natural and handle everyday questions about your services, hours and prices. When the agent is unsure, it takes a message or hands the call to you."
     },
     {
         q: "What is Google & AI Search SEO?",
-        a: "Traditional SEO just focuses on Google Search. But today, customers ask ChatGPT, Gemini, and Siri for recommendations. We optimize your digital presence so your business is the top recommendation on both traditional search engines AND modern AI platforms."
-    },
-    {
-        q: "Can you build an app or website with AI tools built in?",
-        a: "Absolutely. We build high-converting websites and scalable mobile apps with these AI automations built right in. Your website becomes a 24/7 sales machine instead of just a digital brochure."
-    },
-    {
-        q: "How fast will I see a return on my investment?",
-        a: "Most businesses see an immediate ROI the day the automation goes live. If our AI receptionist saves you the cost of hiring a full-time staff member, or our WhatsApp bot books just 3 extra high-ticket clients a month, the system pays for itself almost instantly."
+        a: "Customers now ask ChatGPT, Gemini and Siri for recommendations as well as searching Google. We make your business easier for all of them to find, understand and trust. Nobody can honestly guarantee a top spot, so we check regularly what they say about you."
     },
     {
         q: "Can you add AI features to my existing website?",
-        a: "Yes. Whether we build your site from scratch or integrate with your existing setup, our AI voice agents, WhatsApp automation, and smart scheduling tools can easily plug into your current workflow to turbocharge your operations."
+        a: "Yes. We can connect voice agents, WhatsApp automation and booking tools to the website you already have instead of rebuilding it."
     }
 ];
 

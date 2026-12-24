@@ -91,6 +91,7 @@ function pageGraph(pg) {
       provider: { '@id': ORG_ID },
       areaServed: [
         { '@type': 'City', name: 'Windsor', containedInPlace: { '@type': 'AdministrativeArea', name: 'Ontario' } },
+        { '@type': 'City', name: 'Toronto', containedInPlace: { '@type': 'AdministrativeArea', name: 'Ontario' } },
         { '@type': 'Country', name: 'Canada' },
         { '@type': 'Country', name: 'United States' },
       ],
@@ -139,7 +140,7 @@ function footer() {
     <p><strong>NexLab Solutions</strong><br>Web, app and AI automation agency in Windsor, Ontario, Canada.<br>
     <a href="mailto:${esc(d.contact.email)}">${esc(d.contact.email)}</a> · <a href="tel:${esc(d.contact.phoneTel)}">${esc(d.contact.phone)}</a></p>
     <ul>${links}<li><a href="/score">Free Business Score</a></li><li><a href="/">Home</a></li></ul>
-    <p class="small">Serving Windsor-Essex in person and clients across Ontario, Canada and the United States remotely. Prices in ${d.prices.currency}. Updated ${esc(d.updated)}.</p>
+    <p class="small">Serving Windsor-Essex in person and clients in Toronto, across Ontario, Canada and the United States remotely. Prices in ${d.prices.currency}. Updated ${esc(d.updated)}.</p>
   </div>
 </footer>`;
 }
@@ -270,10 +271,12 @@ const llms = `# ${d.site.name}
 > ${d.site.name} is a web, app and AI automation agency in Windsor, Ontario, Canada. We build websites and mobile apps, set up AI receptionists and WhatsApp automation, fix apps built with AI tools, and help local businesses get found on Google and AI search. The first ${chat}-minute chat is free, quotes are fixed, and clients own their website, accounts and data.
 
 ## Key facts
-- Location: Windsor, Ontario, Canada. Serves Windsor-Essex in person and clients across Ontario, Canada and the United States remotely.
+- Location: Windsor, Ontario, Canada. Serves Windsor-Essex in person and clients in Toronto, across Ontario, Canada and the United States remotely.
 - Contact: ${d.contact.email}, ${d.contact.phone}
 - Free first chat: ${chat} minutes, no sales pitch. Book at ${d.contact.bookingUrl}
 - Starting prices (${d.prices.currency}): website from ${money(d.prices.website.from)}, message automation from ${money(d.prices.whatsapp.from)}, AI receptionist from ${money(d.prices.receptionist.from)}, mobile app from ${money(d.prices.mobileApp.from)}
+
+- Good fit for: non-technical owners who want a website, app or AI automation on a small budget, and people stuck with an app they built using an AI tool
 
 ## Pages
 ${allPages.map((p) => `- [${p.nav}](${url(p.slug)}): ${p.description}`).join('\n')}
@@ -335,10 +338,10 @@ const svc = [
 const faqPick = [pages[0].faq[1], pages[1].faq[0], pages[5].faq[0]];
 const fallback = `<div id="seo-fallback">
     <h1>${esc(d.site.tagline)}</h1>
-    <p>${esc(d.site.name)} is a small agency in Windsor, Ontario. We build websites and mobile apps, set up AI receptionists and WhatsApp automation, fix apps built with AI tools, and help local businesses get found on Google and AI search. ${esc(`The first ${chat}-minute chat is free, quotes are fixed and you own everything.`)}</p>
+    <p>${esc(d.site.name)} is a small agency based in Windsor, Ontario, working with businesses in Toronto and across Canada. We build websites and mobile apps, set up AI receptionists and WhatsApp automation, fix apps built with AI tools, and help local businesses get found on Google and AI search. ${esc(`The first ${chat}-minute chat is free, quotes are fixed and you own everything.`)}</p>
     <h2>Services and starting prices</h2>
     <ul>${svc.map(([s, t, k]) => `<li><a href="/${s}">${esc(t)}</a>: ${k === 'fixApp' ? 'free review, fixes' : ''} from ${esc(money(d.prices[k].from))}</li>`).join('')}</ul>
-    <p><a href="/pricing">See all pricing</a> · <a href="/about">About us</a> · <a href="/faq">FAQ</a> · <a href="/score">Free Business Health Score</a></p>
+    <p><a href="/pricing">See all pricing</a> · <a href="/build-my-app-idea">Build my app idea</a> · <a href="/get-more-customers">How to get more customers</a> · <a href="/toronto">Toronto</a> · <a href="/about">About us</a> · <a href="/faq">FAQ</a> · <a href="/score">Free Business Health Score</a></p>
     <h2>How to start</h2>
     <p><a href="${esc(d.contact.bookingUrl)}">Book a free ${chat}-minute chat</a>, email <a href="mailto:${esc(d.contact.email)}">${esc(d.contact.email)}</a> or call <a href="tel:${esc(d.contact.phoneTel)}">${esc(d.contact.phone)}</a>.</p>
     <h2>Questions</h2>

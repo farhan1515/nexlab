@@ -13,7 +13,7 @@ export function buildPages(d) {
 
   const faqWhere = {
     q: 'Where is NexLab Solutions based and who do you work with?',
-    a: `NexLab Solutions is based in ${CITY}. We work in person with small businesses in Windsor-Essex and remotely with clients across Ontario, Canada and the United States.`,
+    a: `NexLab Solutions is based in ${CITY}. We work in person with small businesses in Windsor-Essex and remotely with clients in Toronto, across Ontario, the rest of Canada and the United States.`,
   };
 
   const pages = [
@@ -21,7 +21,7 @@ export function buildPages(d) {
     {
       slug: 'pricing',
       nav: 'Pricing',
-      title: 'Pricing | Websites, Apps & AI Automation in Windsor | NexLab',
+      title: 'Pricing | Websites, Apps & AI Automation in Canada | NexLab',
       description: `Starting prices for websites, AI receptionists, message automation, app fixes and mobile apps from NexLab Solutions in ${CITY}. Free ${chat}-minute chat. Fixed quotes.`,
       h1: 'NexLab Solutions pricing: starting prices and fixed quotes',
       lead: `Websites start at ${m(p.website.from)}, message automation at ${m(p.whatsapp.from)}, an AI receptionist at ${m(p.receptionist.from)} and mobile apps at ${m(p.mobileApp.from)}. Every project starts with a free ${chat}-minute chat. You get a fixed written quote before any paid work begins, and you own your website, accounts and data.`,
@@ -75,10 +75,10 @@ export function buildPages(d) {
     {
       slug: 'fix-my-ai-app',
       nav: 'Fix My AI-Built App',
-      title: 'Stuck With an AI-Built App? Free Review | NexLab Solutions',
-      description: `Built an app with Lovable, Bolt, Replit, Base44 or Cursor and it is stuck? NexLab Solutions in ${CITY} reviews it free, explains the problems in plain English and fixes or finishes it.`,
+      title: 'Fix or Finish a Lovable, Bolt or Replit App | Canada | NexLab',
+      description: `Built an app with Lovable, Bolt, Replit, Base44 or Cursor and it is stuck? NexLab Solutions reviews it free, then fixes or finishes it. From ${m(p.fixApp.from)}, anywhere in Canada.`,
       h1: 'Stuck with an app you built with an AI tool? We will review it for free',
-      lead: `If you built an app with an AI app builder such as Lovable, Bolt, Replit, Base44 or Cursor and it no longer works the way you need, NexLab Solutions in ${CITY} will look at it, explain what is wrong in plain English, and tell you whether it can be fixed or finished without starting over. ${FREE} You do not need to be technical.`,
+      lead: `If you built an app with an AI app builder such as Lovable, Bolt, Replit, Base44 or Cursor and it no longer works the way you need, NexLab Solutions will look at it, explain what is wrong in plain English, and tell you whether it can be fixed or finished without starting over. Single clear fixes start at ${m(p.fixApp.from)}. We are based in ${CITY} and work remotely with app owners across Canada. ${FREE} You do not need to be technical.`,
       service: {
         name: 'Fix or finish an app built with an AI tool',
         type: 'Software development',
@@ -151,9 +151,9 @@ export function buildPages(d) {
       slug: 'ai-automation-for-small-business',
       nav: 'AI Automation',
       title: 'AI Automation for Small Business: What to Automate First | NexLab',
-      description: `What small businesses should automate first with AI, and what it costs. NexLab Solutions in ${CITY} sets up customer replies, bookings and follow-ups. Free ${chat}-minute chat.`,
+      description: `What small businesses should automate first with AI, and what it costs. NexLab Solutions sets up customer replies, bookings and follow-ups across Canada. Free ${chat}-minute chat.`,
       h1: 'AI automation for small businesses: what to automate first and what it costs',
-      lead: `The best first things to automate in a small business are repetitive messages and bookings: answering the same customer questions, confirming and reminding appointments, following up on quote requests and chasing invoices. NexLab Solutions in ${CITY} sets these up for non-technical owners, starting with one small useful automation. Custom automations start at ${m(p.automation.from)} per workflow. ${FREE}`,
+      lead: `The best first things to automate in a small business are repetitive messages and bookings: answering the same customer questions, confirming and reminding appointments, following up on quote requests and chasing invoices. NexLab Solutions, based in ${CITY}, sets these up for non-technical owners in Toronto and across Canada, starting with one small useful automation. Custom automations start at ${m(p.automation.from)} per workflow. ${FREE}`,
       service: {
         name: 'AI automation for small businesses',
         type: 'Business process automation',
@@ -466,6 +466,166 @@ export function buildPages(d) {
         },
       ],
       faq: [faqWhere],
+    },
+
+    // ------------------------------------------------------------------ APP IDEA
+    {
+      slug: 'build-my-app-idea',
+      nav: 'Build My App Idea',
+      title: 'Have an App Idea but Not Technical? Start Here | NexLab Canada',
+      description: `How to turn an app idea into a real app when you cannot code: what to do first, what it costs in Canada and who can build it. Apps from ${m(p.mobileApp.from)}. Free ${chat}-minute chat.`,
+      h1: 'I have an app idea but I am not technical. What do I do?',
+      lead: `Write down the one problem your app solves, talk to a few people who have that problem, then build the smallest version that solves it. You do not need to code or write a technical plan. If you want someone to build it with you, NexLab Solutions works with non-technical founders and business owners across Canada. Apps start at ${m(p.mobileApp.from)}. ${FREE}`,
+      service: {
+        name: 'App development for non-technical founders',
+        type: 'Mobile app development',
+        description: 'Scoping and building a first working version of an app for founders and business owners who do not code.',
+        priceKey: 'mobileApp',
+      },
+      sections: [
+        {
+          h2: 'What to do before you pay anyone',
+          list: [
+            '<strong>Describe the problem in one sentence.</strong> "Salon clients forget appointments" is more useful than "an app like Uber for salons".',
+            '<strong>Ask five people who have the problem.</strong> Find out what they do today and what they would pay for.',
+            '<strong>List the features, then cut the list.</strong> Keep only what the app cannot work without.',
+            '<strong>Check whether you need an app at all.</strong> A website with online booking is cheaper and is sometimes enough.',
+          ],
+          ordered: true,
+        },
+        {
+          h2: 'Build it yourself, hire a freelancer or hire an agency?',
+          table: {
+            head: ['Option', 'Good when', 'Watch out for'],
+            rows: [
+              ['AI app builder (Lovable, Bolt, Replit, Base44)', 'You want to test an idea quickly and cheaply', 'Logins, payments, security and app store publishing are where people often get stuck'],
+              ['Freelancer', 'The job is small and clearly described', 'You manage the work, and support depends on one person'],
+              ['Small agency such as NexLab', 'You want help deciding what to build as well as building it', 'Ask for a fixed written quote and check that you own the code'],
+              ['Large agency', 'You need a big team or have strict compliance needs', 'Higher prices and longer timelines'],
+            ],
+          },
+        },
+        {
+          h2: 'What an app costs with NexLab',
+          paragraphs: [
+            `Apps start at ${m(p.mobileApp.from)}, which covers ${p.mobileApp.scope}. Payments, chat, maps, admin dashboards and connections to other software add to the price. You get a fixed written quote after the free chat. See all <a href="/pricing">starting prices</a>.`,
+          ],
+        },
+        {
+          h2: 'Questions to ask any app developer',
+          list: [
+            'Will I own the code, the app store accounts and the customer data?',
+            'Is the price fixed, and what exactly does it include?',
+            'What will I pay every month after launch?',
+            'How will I see progress while you build?',
+            'What happens if something breaks after launch?',
+          ],
+        },
+        {
+          h2: 'Already started and got stuck?',
+          paragraphs: ['You may not need to start again. See <a href="/fix-my-ai-app">fixing or finishing an app built with an AI tool</a>.'],
+        },
+      ],
+      faq: [
+        { q: 'Can I build an app if I cannot code?', a: 'Yes. You can test a simple idea with an AI app builder, or have someone build it for you. What you need to bring is a clear problem, the people who have it and a rough budget.' },
+        { q: 'How much does it cost to turn an app idea into an app in Canada?', a: `Prices vary widely with features and with who builds it. With NexLab Solutions, a first working version of a simple iOS and Android app starts at ${m(p.mobileApp.from)}, with a fixed quote after a free chat.` },
+        { q: 'What if my idea does not need an app?', a: 'We will tell you. If a website or a simple automation solves the problem for less, we recommend that instead.' },
+        faqWhere,
+      ],
+    },
+
+    // ------------------------------------------------------------------ MORE CUSTOMERS
+    {
+      slug: 'get-more-customers',
+      nav: 'Get More Customers',
+      title: 'How to Get More Customers for a Small Business in Canada | NexLab',
+      description: `Practical ways for a small business to get more customers and leads, in the order to try them, including what you can do free today. From NexLab Solutions. Free ${chat}-minute chat.`,
+      h1: 'How to get more customers for your small business',
+      lead: `Start with the people already looking for you: complete your Google Business Profile, ask happy customers for reviews, reply to every enquiry quickly, and make it easy to book or buy on your website. Most of that is free. Pay for ads only after those basics work, or you pay for visitors who leave. If you want a second opinion on your business, NexLab Solutions offers a free ${chat}-minute chat to owners anywhere in Canada.`,
+      sections: [
+        {
+          h2: 'Free things to do this week',
+          list: [
+            '<strong>Claim your Google Business Profile.</strong> Pick the right category, add hours, services and real photos. Map listings feed Google, and in our December 2026 tests ChatGPT showed them too.',
+            '<strong>Ask your last ten happy customers for a review.</strong> Send the direct link. Never pay for reviews or offer rewards for them.',
+            '<strong>Time how long you take to reply.</strong> Send yourself an enquiry. If the answer takes hours, fix that before you buy any advertising.',
+            '<strong>Call past customers.</strong> A short, personal check-in is often the quickest source of repeat work.',
+            '<strong>Ask for referrals by name.</strong> "Do you know one person who needs this?" works better than "tell your friends".',
+          ],
+          ordered: true,
+        },
+        {
+          h2: 'Find where you are losing customers',
+          table: {
+            head: ['What you notice', 'Likely problem', 'First fix'],
+            rows: [
+              ['Few people contact you at all', 'People cannot find you', '<a href="/google-and-ai-search-seo">Google profile, listings and AI search setup</a>'],
+              ['People visit your site but do not get in touch', 'The site is unclear, slow or has no next step', '<a href="/website-design-windsor">A clearer website</a> with prices and one obvious button'],
+              ['You miss calls or answer messages late', 'Slow response', '<a href="/ai-receptionist-whatsapp-automation">AI receptionist or automatic replies</a>'],
+              ['Many quotes, few sales', 'No follow-up', '<a href="/ai-automation-for-small-business">Automatic follow-up</a> on open quotes'],
+            ],
+          },
+        },
+        {
+          h2: 'When to pay for ads',
+          paragraphs: [
+            'Ads make sense when your website turns visitors into enquiries, you reply quickly and you know roughly what a new customer is worth. Start with a small daily budget and one service. Stop if you cannot trace enquiries back to the ads.',
+          ],
+        },
+        {
+          h2: 'Check your own business',
+          paragraphs: [
+            `The <a href="/score">free Business Health Score</a> takes about two minutes and shows where you may be losing customers. If you would rather talk it through, <a href="${book}" rel="noopener">book a free chat</a>. We will tell you if the fix is something you can do yourself.`,
+          ],
+        },
+      ],
+      faq: [
+        { q: 'What is the cheapest way to get more customers?', a: 'Complete your Google Business Profile, ask happy customers for reviews and referrals, contact past customers and reply to enquiries faster. All of these are free.' },
+        { q: 'How can a small business get more leads online?', a: 'Be easy to find on Google, Maps and AI tools, show clear prices and one next step on your website, and answer every enquiry quickly. Then add ads if the basics are working.' },
+        { q: 'Why do people visit my website but not contact me?', a: 'Common reasons are unclear services, no prices, a slow or awkward mobile page, no reviews, and no obvious next step such as call, book or request a quote.' },
+        faqWhere,
+      ],
+    },
+
+    // ------------------------------------------------------------------ TORONTO
+    {
+      slug: 'toronto',
+      nav: 'Toronto',
+      title: 'Affordable Websites, Apps & AI Automation in Toronto | NexLab',
+      description: `Websites from ${m(p.website.from)}, AI automation from ${m(p.automation.from)} and apps from ${m(p.mobileApp.from)} for Toronto and GTA small businesses. Fixed quotes. Free ${chat}-minute chat.`,
+      h1: 'Websites, apps and AI automation for Toronto small businesses',
+      lead: `NexLab Solutions works remotely with small businesses in Toronto and the GTA from our base in ${CITY}. Websites start at ${m(p.website.from)}, message automation at ${m(p.whatsapp.from)}, custom AI automation at ${m(p.automation.from)} per workflow and mobile apps at ${m(p.mobileApp.from)}. ${FREE} You do not need to be technical.`,
+      sections: [
+        {
+          h2: 'Is a remote agency right for you?',
+          paragraphs: [
+            'We do not have a Toronto office, and we would rather say so up front. Calls happen by phone or video, you see progress every week, and we are in the same time zone. If you need someone on site every week, a Toronto agency will suit you better.',
+          ],
+        },
+        {
+          h2: 'Where to start on a small budget',
+          table: {
+            head: ['Your situation', 'Start with', 'Starting price'],
+            rows: [
+              ['You have no website, or an old one', '<a href="/website-design-windsor">A website of up to 5 pages</a>', m(p.website.from)],
+              ['You answer the same messages all day', '<a href="/ai-receptionist-whatsapp-automation">Automatic replies on one channel</a>', m(p.whatsapp.from)],
+              ['You miss calls while serving customers', '<a href="/ai-receptionist-whatsapp-automation">An AI receptionist</a>', m(p.receptionist.from)],
+              ['Quotes and invoices need chasing', '<a href="/ai-automation-for-small-business">One automated workflow</a>', m(p.automation.from)],
+              ['Your AI-built app is broken', '<a href="/fix-my-ai-app">A free review, then a fix</a>', m(p.fixApp.from)],
+              ['You have an app idea', '<a href="/build-my-app-idea">A first working version</a>', m(p.mobileApp.from)],
+            ],
+          },
+        },
+        {
+          h2: 'What you pay besides our price',
+          paragraphs: ['Domain, hosting, phone minutes and AI usage are billed by the provider to an account in your name. Your quote lists each one, so you can compare us fairly with agencies that charge a monthly retainer.'],
+        },
+      ],
+      faq: [
+        { q: 'Do you have an office in Toronto?', a: `No. We are based in ${CITY} and work with Toronto and GTA businesses by phone, video and email.` },
+        { q: 'How much does AI automation cost for a Toronto small business?', a: `With NexLab Solutions, message automation starts at ${m(p.whatsapp.from)}, a custom workflow at ${m(p.automation.from)} and an AI receptionist at ${m(p.receptionist.from)}. Third-party tool fees are listed separately in your quote.` },
+        faqWhere,
+      ],
     },
   ];
 
